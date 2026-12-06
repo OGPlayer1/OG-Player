@@ -540,15 +540,31 @@ class MusicPlayerManager(context: Context) {
     }
 
 
+
     fun setLibraryPlaylist(songs: List<Song>) {
         libraryPlaylist = songs
         librarySongsById = songs.associateBy { it.id }
 
-        // Replace the restored placeholder with the actual library Song.
-        currentSong.value?.let { restoredSong ->
-            librarySongsById[restoredSong.id]?.let { actualSong ->
-                currentSong.value = actualSong
-            }
+        // Restore the actual library Song when a saved song exists.
+        val restoredSong = currentSong.value?.let { savedSong ->
+            librarySongsById[savedSong.id]
+        }
+
+        if (restoredSong != null) {
+            currentSong.value = restoredSong
+        } else if (songs.isNotEmpty()) {
+            // Fresh install or previously saved song is unavailable.
+            // Select the first song without starting playback.
+            val firstSong = songs.first()
+
+            currentSong.value = firstSong
+            currentPosition.value = 0L
+            duration.value = firstSong.duration
+
+            restoredPositionPending = false
+
+            saveLastSong(firstSong)
+            savePlaybackPosition(0L)
         }
 
         if (songs.isNotEmpty()) {
@@ -574,7 +590,22 @@ class MusicPlayerManager(context: Context) {
                 savePlaybackState()
             }
         }
+
+        // Initialize the All Songs queue when no queue was restored.
+        if (
+            songs.isNotEmpty() &&
+            playlist.isEmpty() &&
+            !restoredPlaylistPending
+        ) {
+            playlist = songs
+            activePlaylistType = PlaylistType.ALL_SONGS
+            activePlaylistId = null
+            activeFavoritesQueue = false
+
+            savePlaybackState()
+        }
     }
+
 
 
     private fun restoreJumpBackIn(songs: List<Song>) {
