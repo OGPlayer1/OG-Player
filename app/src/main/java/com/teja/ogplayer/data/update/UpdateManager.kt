@@ -24,7 +24,7 @@ import java.net.URL
 
 object UpdateManager {
     // TODO: GitHub "user/repo"
-    const val REPO = "TejaKoduru-0329/OG-Player"
+    const val REPO = "OGPlayer1/OG-Player"
 
     data class Info(val version: String, val notes: String, val apkUrl: String, val size: Long)
 
