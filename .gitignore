@@ -16,3 +16,4 @@ local.properties
 
 # Android Studio project settings
 .idea/
+/key.properties
