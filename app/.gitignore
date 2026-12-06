@@ -1,0 +1,17 @@
+/build
+
+# Build outputs
+**/build/
+*.apk
+*.aab
+
+# Signing files
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# Secrets and environment files
+.env
+.env.*
+secrets.properties

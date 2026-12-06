@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.OGPlayer"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <item name="android:windowSplashScreenBackground">#000000</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+
+    </style>
+</resources>
