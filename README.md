@@ -1,31 +1,72 @@
-# OG Player
+ <div align="center">
 
-**Your Music. Your Experience.**
+<img src="assets/app_icon.webp" width="140" alt="OG Player App Icon">
 
-OG Player is an Android music player designed to deliver a clean listening experience with a custom neomorphic interface and audio customization.
+# OG PLAYER
+
+### Your Music. Your Experience.
+
+A powerful offline Android music player with a custom neomorphic interface and audio customization.
+
+![Android](https://img.shields.io/badge/Platform-Android-green?logo=android)
+![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin)
+![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-blue)
+![License](https://img.shields.io/badge/License-Proprietary-red)
+
+[**Download APK**](../../releases) · [**Features**](#features) · [**Screenshots**](#screenshots)
+
+</div>
+
+---
+
+## About
+
+**OG Player** is an Android music player designed for music lovers who want a personalized listening experience.
+
+With a distinctive red-and-black identity, neomorphic interface, custom typography and audio controls, OG Player brings your local music library into one place.
 
 ## Features
 
-- 🎵 Local music playback
-- 🎧 Support for MP3, AAC, FLAC and WAV formats
-- 🎚️ Custom equalizer with bass and treble controls
-- ❤️ Favorite tracks
-- 📂 Music library and playlist management
-- 🎨 Light and Dark Neomorphic themes
-- ▶️ Recently played tracks
-- 🎼 Albums, Artists and Songs browsing
-- 🔊 Audio customization
+| Feature | Description |
+|---|---|
+| 🎵 Local Music | Browse and play music stored on your device |
+| 🎧 Audio Formats | MP3, AAC, FLAC and WAV support |
+| 🎚️ Equalizer | Custom equalizer with bass and treble controls |
+| ❤️ Favorites | Save and manage your favorite tracks |
+| 📂 Playlists | Music library and playlist management |
+| 🎨 Themes | Light and Dark Neomorphic themes |
+| ▶️ Recently Played | Access your recently played tracks |
+| 🎼 Music Library | Browse Albums, Artists and Songs |
+| 🔊 Audio Customization | Personalize your listening experience |
 
 ## Screenshots
 
-Coming soon.
+<div align="center">
+
+### Home
+
+<img src="screenshots/home.png" width="260" alt="OG Player Home Screen">
+
+### Now Playing
+
+<img src="screenshots/now-playing.png" width="260" alt="OG Player Now Playing Screen">
+
+### Equalizer
+
+<img src="screenshots/equalizer.png" width="260" alt="OG Player Equalizer Screen">
+
+### Settings
+
+<img src="screenshots/settings.png" width="260" alt="OG Player Settings Screen">
+
+</div>
 
 ## Technology Stack
 
-- Kotlin
-- Android SDK
-- Jetpack Compose
-- Android Media playback technologies
+- **Language:** Kotlin
+- **Platform:** Android SDK
+- **UI:** Jetpack Compose
+- **Playback:** Android Media playback technologies
 
 ## Installation
 
@@ -59,5 +100,10 @@ See the [LICENSE](LICENSE) file for complete terms.
 
 ---
 
-**OG Player**  
+<div align="center">
+
+**OG PLAYER**
+
 Made with ❤️ for music lovers.
+
+</div>
